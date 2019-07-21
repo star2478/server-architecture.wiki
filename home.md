@@ -6,13 +6,13 @@ IT界发展至今，已经诞生了数以亿计的服务端软件技术，大到
 >df
 
 ## 十大元问题
-* 研发效率
-* 资源使用效率
-* 可用性
-* 数据
-* 性能
-* 伸缩性
-* 扩展性
-* 安全
-* 可维护性
-* 质量
+* [研发效率](https://github.com/star2478/server-tech-tree/wiki/研发效率)
+* [资源使用效率](https://github.com/star2478/server-tech-tree/wiki/资源使用效率)
+* [可用性](https://github.com/star2478/server-tech-tree/wiki/可用性)
+* [数据](https://github.com/star2478/server-tech-tree/wiki/数据)
+* [性能](https://github.com/star2478/server-tech-tree/wiki/性能)
+* [伸缩性](https://github.com/star2478/server-tech-tree/wiki/伸缩性)
+* [扩展性](https://github.com/star2478/server-tech-tree/wiki/扩展性)
+* [安全](https://github.com/star2478/server-tech-tree/wiki/安全)
+* [可维护性](https://github.com/star2478/server-tech-tree/wiki/可维护性)
+* [质量](https://github.com/star2478/server-tech-tree/wiki/质量)
