@@ -16,4 +16,4 @@ IT界发展至今，已经诞生了数以亿计的服务端软件技术，大到
 * [可维护性](https://github.com/star2478/server-tech-tree/wiki/可维护性)
 * [质量](https://github.com/star2478/server-tech-tree/wiki/质量)
 
-> 本文所述元问题仅代表作者个人意见
+> 本文所划分的元问题仅代表作者个人意见
